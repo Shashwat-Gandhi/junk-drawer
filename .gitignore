@@ -1,0 +1,15 @@
+# Secrets. Never commit these.
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Keep the template.
+!.env.example
+
+# Tooling and OS noise
+node_modules/
+.DS_Store
+*.log
+npm-debug.log*

@@ -1,0 +1,17 @@
+{
+  "name": "Junk Drawer",
+  "short_name": "Junk Drawer",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#241910",
+  "theme_color": "#241910",
+  "start_url": "./",
+  "icons": [
+    {
+      "src": "assets/ui/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

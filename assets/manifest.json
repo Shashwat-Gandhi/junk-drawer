@@ -1,0 +1,21 @@
+{
+  "items": {
+    "screw": "assets/items/screw.png",
+    "button": "assets/items/button.png",
+    "coin": "assets/items/coin.png",
+    "key": "assets/items/key.png",
+    "battery": "assets/items/battery.png",
+    "clip": "assets/items/clip.png",
+    "marble": "assets/items/marble.png",
+    "cap": "assets/items/cap.png",
+    "die": "assets/items/die.png",
+    "ring": "assets/items/ring.png"
+  },
+  "decor": {
+    "lamp": "assets/decor/lamp.png",
+    "rug": "assets/decor/rug.png",
+    "plant": "assets/decor/plant.png",
+    "frame": "assets/decor/frame.png"
+  },
+  "icon": "assets/ui/icon.png"
+}
